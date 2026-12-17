@@ -3973,7 +3973,7 @@ function decorate(s){
  const people=s.querySelectorAll('.person');
  people.forEach((p,i)=>{const c=PAL[i+1][0];p.style.setProperty('--c',c);const av=el('span','av',p.querySelector('b').textContent.split(' ').map(x=>x[0]).join('').slice(0,2));p.insertBefore(av,p.querySelector('b'))});
  if(people.length){s.classList.add('title');route(s)}
- if(s.classList.contains('closing')){const c=el('div','chips');['Ashan','Muhammad','Hasan','Huma','Mahnoor'].forEach((m,i)=>{const x=el('i');x.textContent=m;x.style.setProperty('--c',PAL[i+1][0]);x.style.animationDelay=(.5+i*.1)+'s,'+(i*.4)+'s';c.append(x)});s.append(c)}
+ if(s.classList.contains('closing')){const c=el('div','chips');['Ashan','Usman','Hasan','Huma','Mahnoor'].forEach((m,i)=>{const x=el('i');x.textContent=m;x.style.setProperty('--c',PAL[i+1][0]);x.style.animationDelay=(.5+i*.1)+'s,'+(i*.4)+'s';c.append(x)});s.append(c)}
  
  detail(s);
  const w=el('i','sweep');w.style.setProperty('--c',a);stage.append(w);setTimeout(()=>w.remove(),900);
